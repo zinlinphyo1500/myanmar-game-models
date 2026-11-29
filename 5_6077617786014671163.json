@@ -1,0 +1,1421 @@
+{
+ "schemaVersion": 2,
+ "note": "Myanmar house recipes for the low-poly house builder. Sizes are game units.",
+ "recipes": [
+  {
+   "id": "house_01_traditional",
+   "kind": "house",
+   "footprint": [
+    9,
+    9
+   ],
+   "wallHeight": 2.6,
+   "storeys": 1,
+   "colors": {
+    "wall": "#A5573C",
+    "trim": "#8A4630",
+    "roof": "#B8603F",
+    "door": "#4A2A20",
+    "post": "#8A4630",
+    "railing": "#8A4630"
+   },
+   "roof": {
+    "type": "curved2tier",
+    "overhang": 1.4,
+    "pitch": 0.8
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "dark"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "stilts": {
+    "height": 2.2,
+    "posts": 12
+   },
+   "stairs": {
+    "side": "front",
+    "width": 1.6
+   },
+   "weight": 3
+  },
+  {
+   "id": "house_02_thatch_stilt",
+   "kind": "hut",
+   "footprint": [
+    8,
+    8
+   ],
+   "wallHeight": 2.4,
+   "storeys": 1,
+   "colors": {
+    "wall": "#B98E5A",
+    "trim": "#8B6A3E",
+    "roof": "#D8B45A",
+    "door": "#5A3A22",
+    "post": "#8B6A3E",
+    "railing": "#8B6A3E"
+   },
+   "roof": {
+    "type": "hip",
+    "material": "thatch",
+    "overhang": 1.0,
+    "pitch": 0.75
+   },
+   "windows": {
+    "perSide": 1,
+    "style": "dark"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "stilts": {
+    "height": 2.2,
+    "posts": 10
+   },
+   "stairs": {
+    "side": "front",
+    "width": 1.4
+   },
+   "balcony": {
+    "sides": [
+     "front"
+    ],
+    "depth": 1.2,
+    "railing": "wood"
+   },
+   "weight": 2
+  },
+  {
+   "id": "house_03_bungalow",
+   "kind": "house",
+   "footprint": [
+    9,
+    8
+   ],
+   "wallHeight": 3.2,
+   "storeys": 1,
+   "colors": {
+    "wall": "#EBD9B4",
+    "trim": "#FFFFFF",
+    "roof": "#8E2F34",
+    "door": "#6B2E22",
+    "plinth": "#C9B48A",
+    "fence": "#FFFFFF"
+   },
+   "roof": {
+    "type": "hip",
+    "overhang": 0.9,
+    "pitch": 0.42,
+    "ridgeCap": true
+   },
+   "windows": {
+    "perSide": 1,
+    "style": "dark"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.4,
+    "porch": {
+     "depth": 2,
+     "posts": 1,
+     "steps": 3
+    }
+   },
+   "plinth": true,
+   "fence": {
+    "type": "picket",
+    "height": 0.9,
+    "gateGap": 2.2
+   },
+   "weight": 5
+  },
+  {
+   "id": "house_04_two_storey_blue",
+   "kind": "house",
+   "footprint": [
+    9,
+    8
+   ],
+   "wallHeight": 3,
+   "storeys": 2,
+   "colors": {
+    "wall": "#F2F2F0",
+    "trim": "#FFFFFF",
+    "roof": "#3F6FB5",
+    "door": "#7A5238",
+    "plinth": "#CFCFCF",
+    "railing": "#FFFFFF",
+    "fence": "#FFFFFF"
+   },
+   "roof": {
+    "type": "hip",
+    "overhang": 0.8,
+    "pitch": 0.4
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "balcony": {
+    "sides": [
+     "front"
+    ],
+    "depth": 1.4,
+    "railing": "metal",
+    "storeys": [
+     2
+    ]
+   },
+   "fence": {
+    "type": "wall",
+    "height": 0.8,
+    "gateGap": 2.0
+   },
+   "pots": 2,
+   "weight": 4
+  },
+  {
+   "id": "house_05_two_storey_wood_balcony",
+   "kind": "house",
+   "footprint": [
+    9,
+    8
+   ],
+   "wallHeight": 3,
+   "storeys": 2,
+   "colors": {
+    "wall": "#E8E4DA",
+    "trim": "#8A5A3E",
+    "roof": "#7FA7D6",
+    "door": "#6B4A32",
+    "railing": "#9A6A44",
+    "post": "#9A6A44"
+   },
+   "roof": {
+    "type": "hip",
+    "overhang": 1.0,
+    "pitch": 0.42
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "balcony": {
+    "sides": [
+     "front",
+     "left",
+     "right"
+    ],
+    "depth": 1.4,
+    "railing": "wood",
+    "storeys": [
+     2
+    ]
+   },
+   "weight": 3
+  },
+  {
+   "id": "house_06_grey_roof_wood",
+   "kind": "house",
+   "footprint": [
+    9,
+    8
+   ],
+   "wallHeight": 3,
+   "storeys": 2,
+   "colors": {
+    "wall": "#B7A58A",
+    "trim": "#8A6A4A",
+    "roof": "#9A9A98",
+    "door": "#5E4430",
+    "railing": "#8A6A4A",
+    "post": "#8A6A4A"
+   },
+   "roof": {
+    "type": "hip",
+    "material": "corrugated",
+    "overhang": 0.9,
+    "pitch": 0.4,
+    "stripes": true
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "balcony": {
+    "sides": [
+     "front",
+     "right"
+    ],
+    "depth": 1.4,
+    "railing": "wood",
+    "storeys": [
+     2
+    ]
+   },
+   "outerStairs": {
+    "side": "left"
+   },
+   "weight": 2
+  },
+  {
+   "id": "house_07_royal",
+   "kind": "house",
+   "footprint": [
+    10,
+    9
+   ],
+   "wallHeight": 2.8,
+   "storeys": 1,
+   "colors": {
+    "wall": "#E9D7A0",
+    "trim": "#D9AE3F",
+    "roof": "#D9AE3F",
+    "door": "#7A3A22",
+    "post": "#D9AE3F",
+    "railing": "#D9AE3F"
+   },
+   "roof": {
+    "type": "curved2tier",
+    "overhang": 1.2,
+    "pitch": 0.7,
+    "goldTrim": true
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "stilts": {
+    "height": 1.4,
+    "posts": 12
+   },
+   "stairs": {
+    "side": "front",
+    "width": 1.8
+   },
+   "weight": 1
+  },
+  {
+   "id": "house_08_townhouse_flat",
+   "kind": "house",
+   "footprint": [
+    8,
+    9
+   ],
+   "wallHeight": 3,
+   "storeys": 2,
+   "colors": {
+    "wall": "#ECEBE6",
+    "trim": "#FFFFFF",
+    "roof": "#BDBDB8",
+    "door": "#8A5A3E",
+    "railing": "#7A5238"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.3,
+    "waterTank": true
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "balcony": {
+    "sides": [
+     "front"
+    ],
+    "depth": 1.2,
+    "railing": "wood",
+    "storeys": [
+     2
+    ]
+   },
+   "weight": 4
+  },
+  {
+   "id": "house_09_narrow_3storey",
+   "kind": "house",
+   "footprint": [
+    6,
+    7
+   ],
+   "wallHeight": 3,
+   "storeys": 3,
+   "colors": {
+    "wall": "#D9CDB4",
+    "trim": "#FFFFFF",
+    "roof": "#9C9A94",
+    "door": "#6B4A32"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.3
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "weight": 3
+  },
+  {
+   "id": "house_10_colonial",
+   "kind": "house",
+   "footprint": [
+    10,
+    8
+   ],
+   "wallHeight": 3.2,
+   "storeys": 2,
+   "colors": {
+    "wall": "#E8B93E",
+    "trim": "#FFFFFF",
+    "roof": "#C8663F",
+    "door": "#7A3A22",
+    "plinth": "#C9B48A",
+    "railing": "#FFFFFF"
+   },
+   "roof": {
+    "type": "hip",
+    "overhang": 0.9,
+    "pitch": 0.38
+   },
+   "windows": {
+    "perSide": 3,
+    "style": "arched"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "balcony": {
+    "sides": [
+     "front"
+    ],
+    "depth": 1.2,
+    "railing": "metal",
+    "storeys": [
+     2
+    ]
+   },
+   "weight": 3
+  },
+  {
+   "id": "house_11_corrugated_grey",
+   "kind": "house",
+   "footprint": [
+    8,
+    6
+   ],
+   "wallHeight": 2.6,
+   "storeys": 1,
+   "colors": {
+    "wall": "#C8CBCC",
+    "trim": "#FFFFFF",
+    "roof": "#A7ABAD",
+    "door": "#7A5A44"
+   },
+   "roof": {
+    "type": "gable",
+    "material": "corrugated",
+    "overhang": 0.8,
+    "pitch": 0.45,
+    "stripes": true
+   },
+   "windows": {
+    "perSide": 1,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.2,
+    "porch": {
+     "depth": 1.2,
+     "posts": 2,
+     "steps": 2
+    }
+   },
+   "stilts": {
+    "height": 0.8,
+    "posts": 8
+   },
+   "weight": 4
+  },
+  {
+   "id": "house_12_corrugated_blue_door",
+   "kind": "house",
+   "footprint": [
+    9,
+    6
+   ],
+   "wallHeight": 2.6,
+   "storeys": 1,
+   "colors": {
+    "wall": "#DDE6EA",
+    "trim": "#7FB6C9",
+    "roof": "#9EA3A6",
+    "door": "#4C8FB0"
+   },
+   "roof": {
+    "type": "gable",
+    "material": "corrugated",
+    "overhang": 0.8,
+    "pitch": 0.45,
+    "stripes": true
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.2,
+    "porch": {
+     "depth": 1.2,
+     "posts": 2,
+     "steps": 2
+    }
+   },
+   "plinth": true,
+   "weight": 4
+  },
+  {
+   "id": "house_13_cottage_blue",
+   "kind": "house",
+   "footprint": [
+    7,
+    6
+   ],
+   "wallHeight": 2.6,
+   "storeys": 1,
+   "colors": {
+    "wall": "#F3F1EA",
+    "trim": "#FFFFFF",
+    "roof": "#5E8FC7",
+    "door": "#7A5238",
+    "plinth": "#CFCFCF"
+   },
+   "roof": {
+    "type": "gable",
+    "material": "corrugated",
+    "overhang": 0.7,
+    "pitch": 0.5,
+    "stripes": true
+   },
+   "windows": {
+    "perSide": 1,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.2,
+    "porch": {
+     "depth": 1.0,
+     "posts": 2,
+     "steps": 1
+    }
+   },
+   "plinth": true,
+   "pots": 1,
+   "weight": 5
+  },
+  {
+   "id": "house_14_L_shape",
+   "kind": "house",
+   "footprint": [
+    10,
+    7
+   ],
+   "wallHeight": 3,
+   "storeys": 1,
+   "colors": {
+    "wall": "#F0E4CF",
+    "trim": "#FFFFFF",
+    "roof": "#D2593A",
+    "door": "#7A3A22",
+    "plinth": "#C9B48A"
+   },
+   "roof": {
+    "type": "hip",
+    "overhang": 0.9,
+    "pitch": 0.4
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "dark"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3,
+    "porch": {
+     "depth": 1.6,
+     "posts": 2,
+     "steps": 2
+    }
+   },
+   "plinth": true,
+   "wing": {
+    "side": "right",
+    "width": 4,
+    "depth": 4
+   },
+   "weight": 3
+  },
+  {
+   "id": "house_15_mansion",
+   "kind": "house",
+   "footprint": [
+    11,
+    9
+   ],
+   "wallHeight": 3.4,
+   "storeys": 1,
+   "colors": {
+    "wall": "#EFE4C8",
+    "trim": "#FFFFFF",
+    "roof": "#8A5A44",
+    "door": "#6B3A28",
+    "plinth": "#D8CBA8"
+   },
+   "roof": {
+    "type": "hip",
+    "overhang": 1.0,
+    "pitch": 0.38
+   },
+   "windows": {
+    "perSide": 3,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.6,
+    "porch": {
+     "depth": 2.2,
+     "posts": 0,
+     "steps": 4
+    }
+   },
+   "plinth": true,
+   "columns": {
+    "count": 6
+   },
+   "weight": 1
+  },
+  {
+   "id": "house_16_big_brown",
+   "kind": "house",
+   "footprint": [
+    10,
+    9
+   ],
+   "wallHeight": 3,
+   "storeys": 2,
+   "colors": {
+    "wall": "#A5704B",
+    "trim": "#7A5238",
+    "roof": "#8A5A3E",
+    "door": "#4A2F22",
+    "plinth": "#8A6A4A"
+   },
+   "roof": {
+    "type": "hip",
+    "overhang": 0.8,
+    "pitch": 0.38
+   },
+   "windows": {
+    "perSide": 3,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "weight": 2
+  },
+  {
+   "id": "house_17_wooden_balcony",
+   "kind": "house",
+   "footprint": [
+    10,
+    8
+   ],
+   "wallHeight": 3,
+   "storeys": 1,
+   "colors": {
+    "wall": "#9C6B4A",
+    "trim": "#7A5238",
+    "roof": "#8A5A3E",
+    "door": "#4A2F22",
+    "post": "#6E4A33",
+    "railing": "#7A5238"
+   },
+   "roof": {
+    "type": "gable",
+    "overhang": 1.0,
+    "pitch": 0.55,
+    "crossGable": true
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "stilts": {
+    "height": 2.4,
+    "posts": 12
+   },
+   "balcony": {
+    "sides": [
+     "front",
+     "right"
+    ],
+    "depth": 1.6,
+    "railing": "wood"
+   },
+   "stairs": {
+    "side": "front",
+    "width": 1.6
+   },
+   "weight": 3
+  },
+  {
+   "id": "house_18_wood_two_storey_stilt",
+   "kind": "house",
+   "footprint": [
+    9,
+    8
+   ],
+   "wallHeight": 3,
+   "storeys": 2,
+   "colors": {
+    "wall": "#A5704B",
+    "trim": "#7A5238",
+    "roof": "#8A5A3E",
+    "door": "#4A2F22",
+    "post": "#6E4A33",
+    "railing": "#7A5238"
+   },
+   "roof": {
+    "type": "gable",
+    "overhang": 1.0,
+    "pitch": 0.5
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "stilts": {
+    "height": 2.0,
+    "posts": 10
+   },
+   "balcony": {
+    "sides": [
+     "front",
+     "right"
+    ],
+    "depth": 1.4,
+    "railing": "wood",
+    "storeys": [
+     2
+    ]
+   },
+   "stairs": {
+    "side": "front",
+    "width": 1.6
+   },
+   "weight": 2
+  },
+  {
+   "id": "house_19_duplex_flat",
+   "kind": "house",
+   "footprint": [
+    11,
+    8
+   ],
+   "wallHeight": 3,
+   "storeys": 2,
+   "colors": {
+    "wall": "#E6E4DE",
+    "trim": "#FFFFFF",
+    "roof": "#BDBDB8",
+    "door": "#8A5A3E",
+    "railing": "#D9823B"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.4
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "units": 2,
+   "balcony": {
+    "sides": [
+     "front"
+    ],
+    "depth": 1.4,
+    "railing": "metal",
+    "storeys": [
+     2
+    ]
+   },
+   "weight": 3
+  },
+  {
+   "id": "house_20_curved_wood",
+   "kind": "house",
+   "footprint": [
+    9,
+    9
+   ],
+   "wallHeight": 2.4,
+   "storeys": 1,
+   "colors": {
+    "wall": "#9C6B4A",
+    "trim": "#7A5238",
+    "roof": "#8A5A3E",
+    "door": "#4A2F22",
+    "post": "#6E4A33",
+    "railing": "#7A5238"
+   },
+   "roof": {
+    "type": "curved2tier",
+    "overhang": 1.4,
+    "pitch": 0.8
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "dark"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "stilts": {
+    "height": 1.6,
+    "posts": 12
+   },
+   "balcony": {
+    "sides": [
+     "front",
+     "left",
+     "right"
+    ],
+    "depth": 1.4,
+    "railing": "wood"
+   },
+   "stairs": {
+    "side": "front",
+    "width": 1.6
+   },
+   "weight": 1
+  },
+  {
+   "id": "house_21_luxury_flat",
+   "kind": "house",
+   "footprint": [
+    11,
+    9
+   ],
+   "wallHeight": 3.2,
+   "storeys": 2,
+   "colors": {
+    "wall": "#F4F4F2",
+    "trim": "#2E3A44",
+    "roof": "#DADAD6",
+    "door": "#3A4A55",
+    "railing": "#6FB3B0",
+    "plinth": "#CFCFCF"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5
+   },
+   "windows": {
+    "perSide": 3,
+    "style": "dark"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "balcony": {
+    "sides": [
+     "front"
+    ],
+    "depth": 1.8,
+    "railing": "metal",
+    "storeys": [
+     2
+    ]
+   },
+   "pots": 2,
+   "weight": 1
+  },
+  {
+   "id": "house_22_small_box",
+   "kind": "house",
+   "footprint": [
+    6,
+    6
+   ],
+   "wallHeight": 2.8,
+   "storeys": 1,
+   "colors": {
+    "wall": "#A8815A",
+    "trim": "#FFFFFF",
+    "roof": "#8A6A4A",
+    "door": "#5A3A22",
+    "plinth": "#8A6A4A"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.3
+   },
+   "windows": {
+    "perSide": 1,
+    "style": "dark"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "weight": 4
+  },
+  {
+   "id": "house_23_shophouse_row",
+   "kind": "shophouse",
+   "footprint": [
+    14,
+    7
+   ],
+   "wallHeight": 3,
+   "storeys": 2,
+   "colors": {
+    "wall": "#E3DCD0",
+    "trim": "#FFFFFF",
+    "roof": "#CFCFCB",
+    "door": "#6B8FB0"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.3
+   },
+   "windows": {
+    "perSide": 1,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "units": 3,
+   "shopfront": true,
+   "weight": 4
+  },
+  {
+   "id": "house_24_green_roof_teak",
+   "kind": "house",
+   "footprint": [
+    9,
+    8
+   ],
+   "wallHeight": 2.8,
+   "storeys": 1,
+   "colors": {
+    "wall": "#A5704B",
+    "trim": "#7A5238",
+    "roof": "#5E9A63",
+    "door": "#4A2F22",
+    "post": "#6E4A33",
+    "railing": "#7A5238"
+   },
+   "roof": {
+    "type": "hip",
+    "overhang": 1.2,
+    "pitch": 0.5
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "stilts": {
+    "height": 1.6,
+    "posts": 10
+   },
+   "balcony": {
+    "sides": [
+     "front",
+     "left",
+     "right"
+    ],
+    "depth": 1.4,
+    "railing": "wood"
+   },
+   "stairs": {
+    "side": "front",
+    "width": 1.6
+   },
+   "weight": 2
+  },
+  {
+   "id": "house_25_green_roof_2storey",
+   "kind": "house",
+   "footprint": [
+    9,
+    8
+   ],
+   "wallHeight": 2.8,
+   "storeys": 2,
+   "colors": {
+    "wall": "#A8573C",
+    "trim": "#EDE3D0",
+    "roof": "#5E9A63",
+    "door": "#4A2F22",
+    "railing": "#7A5238"
+   },
+   "roof": {
+    "type": "hip",
+    "overhang": 1.0,
+    "pitch": 0.45
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "balcony": {
+    "sides": [
+     "front"
+    ],
+    "depth": 1.4,
+    "railing": "wood",
+    "storeys": [
+     2
+    ]
+   },
+   "weight": 2
+  },
+  {
+   "id": "house_26_apartment_4",
+   "kind": "apartment",
+   "footprint": [
+    10,
+    8
+   ],
+   "wallHeight": 3,
+   "storeys": 4,
+   "colors": {
+    "wall": "#ECE9E2",
+    "trim": "#FFFFFF",
+    "roof": "#BDBDB8",
+    "door": "#6B8FB0",
+    "railing": "#8A8A88"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.3
+   },
+   "windows": {
+    "perSide": 3,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "balconyEvery": true,
+   "weight": 4
+  },
+  {
+   "id": "house_27_apartment_6_blue",
+   "kind": "apartment",
+   "footprint": [
+    9,
+    8
+   ],
+   "wallHeight": 3,
+   "storeys": 6,
+   "colors": {
+    "wall": "#BFD6E8",
+    "trim": "#FFFFFF",
+    "roof": "#E5EEF5",
+    "door": "#6B8FB0",
+    "railing": "#8A8A88"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.3
+   },
+   "windows": {
+    "perSide": 3,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "balconyEvery": true,
+   "weight": 2
+  },
+  {
+   "id": "house_28_brick_3",
+   "kind": "apartment",
+   "footprint": [
+    8,
+    7
+   ],
+   "wallHeight": 3,
+   "storeys": 3,
+   "colors": {
+    "wall": "#B5573F",
+    "trim": "#EDE3D0",
+    "roof": "#D8D8D5",
+    "door": "#5A3A22"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.3
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "weight": 3
+  },
+  {
+   "id": "house_29_brick_garage",
+   "kind": "house",
+   "footprint": [
+    10,
+    7
+   ],
+   "wallHeight": 3.2,
+   "storeys": 2,
+   "colors": {
+    "wall": "#B5573F",
+    "trim": "#EDE3D0",
+    "roof": "#B04A35",
+    "door": "#5A3A22"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.3
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "garage": {
+    "side": "right",
+    "width": 3.5
+   },
+   "weight": 2
+  },
+  {
+   "id": "house_30_modern_terrace",
+   "kind": "house",
+   "footprint": [
+    10,
+    8
+   ],
+   "wallHeight": 3,
+   "storeys": 2,
+   "colors": {
+    "wall": "#F1F1EE",
+    "trim": "#FFFFFF",
+    "roof": "#CFCFCB",
+    "door": "#8A5A3E",
+    "railing": "#7A5238"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.4
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "balcony": {
+    "sides": [
+     "front"
+    ],
+    "depth": 1.6,
+    "railing": "metal",
+    "storeys": [
+     2
+    ]
+   },
+   "outerStairs": {
+    "side": "right"
+   },
+   "weight": 3
+  },
+  {
+   "id": "house_31_grey_outer_stairs",
+   "kind": "house",
+   "footprint": [
+    8,
+    8
+   ],
+   "wallHeight": 3,
+   "storeys": 2,
+   "colors": {
+    "wall": "#BDC2BD",
+    "trim": "#FFFFFF",
+    "roof": "#CFCFCB",
+    "door": "#7A5238"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.3
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "outerStairs": {
+    "side": "right"
+   },
+   "weight": 3
+  },
+  {
+   "id": "house_32_bamboo_hut",
+   "kind": "hut",
+   "footprint": [
+    5,
+    5
+   ],
+   "wallHeight": 2.2,
+   "storeys": 1,
+   "colors": {
+    "wall": "#C8A96A",
+    "trim": "#9A7A3E",
+    "roof": "#C8B15A",
+    "door": "#5A3A22"
+   },
+   "roof": {
+    "type": "hip",
+    "material": "thatch",
+    "overhang": 1.0,
+    "pitch": 0.9
+   },
+   "windows": {
+    "perSide": 0,
+    "style": "dark"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.0
+   },
+   "weight": 2
+  },
+  {
+   "id": "house_33_bamboo_stilt",
+   "kind": "hut",
+   "footprint": [
+    6,
+    6
+   ],
+   "wallHeight": 2.2,
+   "storeys": 1,
+   "colors": {
+    "wall": "#C8A96A",
+    "trim": "#9A7A3E",
+    "roof": "#C8B15A",
+    "door": "#5A3A22",
+    "post": "#9A7A3E",
+    "railing": "#9A7A3E",
+    "fence": "#C8B15A"
+   },
+   "roof": {
+    "type": "hip",
+    "material": "thatch",
+    "overhang": 1.0,
+    "pitch": 0.85
+   },
+   "windows": {
+    "perSide": 1,
+    "style": "dark"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "stilts": {
+    "height": 1.8,
+    "posts": 6
+   },
+   "stairs": {
+    "side": "front",
+    "width": 1.2
+   },
+   "balcony": {
+    "sides": [
+     "front"
+    ],
+    "depth": 1.0,
+    "railing": "wood"
+   },
+   "fence": {
+    "type": "picket",
+    "height": 0.6,
+    "gateGap": 1.6
+   },
+   "weight": 2
+  },
+  {
+   "id": "house_34_peach",
+   "kind": "house",
+   "footprint": [
+    8,
+    7
+   ],
+   "wallHeight": 2.8,
+   "storeys": 1,
+   "colors": {
+    "wall": "#F0C9A8",
+    "trim": "#FFFFFF",
+    "roof": "#8A5A3E",
+    "door": "#7A3A22",
+    "plinth": "#C9B48A"
+   },
+   "roof": {
+    "type": "hip",
+    "overhang": 0.8,
+    "pitch": 0.42
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "pots": 1,
+   "weight": 5
+  },
+  {
+   "id": "house_35_long_veranda",
+   "kind": "house",
+   "footprint": [
+    13,
+    8
+   ],
+   "wallHeight": 2.8,
+   "storeys": 1,
+   "colors": {
+    "wall": "#F2EFE8",
+    "trim": "#FFFFFF",
+    "roof": "#9A5A3E",
+    "door": "#6B3A28",
+    "plinth": "#CFCFCF",
+    "railing": "#FFFFFF"
+   },
+   "roof": {
+    "type": "hip",
+    "overhang": 1.2,
+    "pitch": 0.35
+   },
+   "windows": {
+    "perSide": 3,
+    "style": "frame"
+   },
+   "door": {
+    "side": "front",
+    "width": 1.3
+   },
+   "plinth": true,
+   "veranda": {
+    "sides": [
+     "front",
+     "left"
+    ],
+    "depth": 2.0,
+    "posts": 6
+   },
+   "weight": 3
+  }
+ ]
+}
