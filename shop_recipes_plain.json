@@ -1,0 +1,1387 @@
+{
+ "schemaVersion": 1,
+ "recipes": [
+  {
+   "id": "shop_01_tea_shop",
+   "kind": "shop",
+   "category": "tea",
+   "weight": 3,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#BFD3E8",
+    "trim": "#FFFFFF",
+    "roof": "#E4ECF4",
+    "awning": "#3E7FC4",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#F2C94C",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "stools",
+     "n": 6,
+     "color": [
+      "#F2C94C",
+      "#4DB6AC",
+      "#5B9BD5"
+     ],
+     "spread": 3.2
+    },
+    {
+     "t": "tables",
+     "n": 3,
+     "color": "#5B9BD5"
+    }
+   ]
+  },
+  {
+   "id": "shop_02_snack_shop",
+   "kind": "shop",
+   "category": "snack",
+   "weight": 2,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#7FB77E",
+    "trim": "#FFFFFF",
+    "roof": "#CFE5CE",
+    "awning": "#4FA25A",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#FFFFFF",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "glass",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "shelves",
+     "n": 2,
+     "color": "#E0E0DA"
+    }
+   ]
+  },
+  {
+   "id": "shop_03_noodle_shop",
+   "kind": "shop",
+   "category": "food",
+   "weight": 3,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#E8A66A",
+    "trim": "#C98A55",
+    "roof": "#F1C59B",
+    "awning": "#EE8A3C",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#C98A55",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "stools",
+     "n": 4,
+     "color": "#B07A4F",
+     "spread": 3.0
+    },
+    {
+     "t": "counter",
+     "n": 1,
+     "color": "#C98A55"
+    }
+   ]
+  },
+  {
+   "id": "shop_04_bbq_grill",
+   "kind": "shop",
+   "category": "food",
+   "weight": 2,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#B7BBC0",
+    "trim": "#8E9399",
+    "roof": "#B5473F",
+    "awning": "#D9473F",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#8E9399",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "grill",
+     "n": 2,
+     "color": "#3A3A3A"
+    },
+    {
+     "t": "chimney",
+     "n": 1,
+     "color": "#9AA0A6"
+    }
+   ]
+  },
+  {
+   "id": "shop_05_general_store",
+   "kind": "shop",
+   "category": "grocery",
+   "weight": 3,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#F2D06B",
+    "trim": "#FFFFFF",
+    "roof": "#F7E3A0",
+    "awning": "#F2B632",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#E0C98A",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "glass",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "shelves",
+     "n": 3,
+     "color": "#C98A55"
+    }
+   ]
+  },
+  {
+   "id": "shop_06_market_hall",
+   "kind": "hall",
+   "category": "market",
+   "weight": 0.6,
+   "footprint": [
+    16,
+    12
+   ],
+   "wallHeight": 4.2,
+   "colors": {
+    "wall": "#CFCFC8",
+    "trim": "#9AA0A6",
+    "roof": "#7FA6D9",
+    "post": "#8A8F96",
+    "awning": "#7FA6D9",
+    "awning2": "#FFFFFF",
+    "counter": "#C98A55",
+    "sign": "#F4F4F2"
+   },
+   "roof": {
+    "type": "gable",
+    "overhang": 1.2,
+    "pitch": 0.35
+   },
+   "posts": {
+    "count": 8,
+    "size": 0.45
+   },
+   "props": [
+    {
+     "t": "crates",
+     "n": 6,
+     "fill": "mixed"
+    },
+    {
+     "t": "tables",
+     "n": 4,
+     "color": "#C98A55"
+    }
+   ]
+  },
+  {
+   "id": "shop_07_pagoda_stall_row",
+   "kind": "stallrow",
+   "category": "pagoda_market",
+   "weight": 0.4,
+   "footprint": [
+    16,
+    8
+   ],
+   "wallHeight": 3.2,
+   "colors": {
+    "wall": "#8B5A32",
+    "trim": "#C9A24A",
+    "roof": "#B8602C",
+    "post": "#7A4A28",
+    "awning": "#4FB3E0",
+    "awning2": "#F2D04A",
+    "counter": "#C98A55",
+    "sign": "#F4F4F2"
+   },
+   "roof": {
+    "type": "tiered",
+    "tiers": 3,
+    "overhang": 0.9,
+    "finial": "#D9B24C"
+   },
+   "stalls": [
+    {
+     "awning": "#4FB3E0"
+    },
+    {
+     "awning": "#F2D04A"
+    },
+    {
+     "awning": "#9B59D0"
+    }
+   ],
+   "props": [
+    {
+     "t": "crates",
+     "n": 3,
+     "fill": "mixed"
+    }
+   ]
+  },
+  {
+   "id": "shop_08_fruit_shop",
+   "kind": "stall",
+   "category": "fruit",
+   "weight": 2,
+   "footprint": [
+    9,
+    6
+   ],
+   "wallHeight": 3.0,
+   "colors": {
+    "wall": "#C98A55",
+    "trim": "#8A5A32",
+    "roof": "#E58BD0",
+    "post": "#7A4A28",
+    "awning": "#E58BD0",
+    "awning2": "#F28FA8",
+    "counter": "#C98A55",
+    "sign": "#F4F4F2"
+   },
+   "roof": {
+    "type": "none"
+   },
+   "umbrellas": {
+    "n": 2,
+    "colors": [
+     "#E58BD0",
+     "#F28FA8"
+    ],
+    "radius": 2.2,
+    "height": 3.2
+   },
+   "props": [
+    {
+     "t": "crates",
+     "n": 6,
+     "fill": "fruit"
+    }
+   ]
+  },
+  {
+   "id": "shop_09_vegetable_shop",
+   "kind": "shop",
+   "category": "vegetable",
+   "weight": 2,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#6DB26B",
+    "trim": "#FFFFFF",
+    "roof": "#C9E4C8",
+    "awning": "#4FA25A",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#8A5A32",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "crates",
+     "n": 7,
+     "fill": "veg"
+    }
+   ]
+  },
+  {
+   "id": "shop_10_meat_shop",
+   "kind": "shop",
+   "category": "meat",
+   "weight": 1.5,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#F1F1EE",
+    "trim": "#9AA0A6",
+    "roof": "#E4E4DE",
+    "awning": "#B8BDC2",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#B0B0AA",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "hangingMeat",
+     "n": 4,
+     "color": "#D9534F"
+    },
+    {
+     "t": "counter",
+     "n": 1,
+     "color": "#B0B0AA"
+    }
+   ]
+  },
+  {
+   "id": "shop_11_fish_shop",
+   "kind": "shop",
+   "category": "fish",
+   "weight": 1.5,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#A9C8E6",
+    "trim": "#FFFFFF",
+    "roof": "#D7E5F2",
+    "awning": "#3E7FC4",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#DCE6EE",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "counter",
+     "n": 1,
+     "color": "#DCE6EE"
+    },
+    {
+     "t": "crates",
+     "n": 3,
+     "fill": "fish"
+    }
+   ]
+  },
+  {
+   "id": "shop_12_dry_food_shop",
+   "kind": "shop",
+   "category": "dryfood",
+   "weight": 2,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#E8D9B5",
+    "trim": "#FFFFFF",
+    "roof": "#F3EAD3",
+    "awning": "#C9B27A",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#C9B27A",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "sacks",
+     "n": 7,
+     "color": "#D9C48E"
+    }
+   ]
+  },
+  {
+   "id": "shop_13_pharmacy",
+   "kind": "shop",
+   "category": "pharmacy",
+   "weight": 1.5,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#F4F6F4",
+    "trim": "#3DAA5C",
+    "roof": "#E8ECE8",
+    "awning": "#E8E2D0",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#FFFFFF",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "glass",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "cross",
+     "n": 1,
+     "color": "#3DAA5C"
+    },
+    {
+     "t": "shelves",
+     "n": 2,
+     "color": "#CFE8D6"
+    }
+   ]
+  },
+  {
+   "id": "shop_14_phone_shop",
+   "kind": "shop",
+   "category": "phone",
+   "weight": 2,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#6FA7DC",
+    "trim": "#FFFFFF",
+    "roof": "#BCD6EE",
+    "awning": "#3E7FC4",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#FFFFFF",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "glass",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "displays",
+     "n": 3,
+     "color": "#2B2B2B"
+    }
+   ]
+  },
+  {
+   "id": "shop_15_electronics_shop",
+   "kind": "shop",
+   "category": "electronics",
+   "weight": 1.5,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#EBD98A",
+    "trim": "#FFFFFF",
+    "roof": "#F6EDBD",
+    "awning": "#F2D04A",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#D9C26A",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "glass",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "shelves",
+     "n": 2,
+     "color": "#BDBDB5"
+    }
+   ]
+  },
+  {
+   "id": "shop_16_clothing_shop",
+   "kind": "shop",
+   "category": "clothing",
+   "weight": 2,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#B58BD9",
+    "trim": "#FFFFFF",
+    "roof": "#DCC6EC",
+    "awning": "#9B59D0",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#FFFFFF",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "clothesRail",
+     "n": 1,
+     "color": "#E86AA6"
+    }
+   ]
+  },
+  {
+   "id": "shop_17_shoe_shop",
+   "kind": "shop",
+   "category": "shoes",
+   "weight": 1.5,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#6CB66A",
+    "trim": "#FFFFFF",
+    "roof": "#C9E4C8",
+    "awning": "#4FA25A",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#FFFFFF",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "glass",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "shelves",
+     "n": 2,
+     "color": "#B6B6AE"
+    }
+   ]
+  },
+  {
+   "id": "shop_18_bookstore",
+   "kind": "shop",
+   "category": "books",
+   "weight": 1.5,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#8A5A3C",
+    "trim": "#E8D9B5",
+    "roof": "#6E4630",
+    "awning": "#8A5A3C",
+    "awning2": "#E8D9B5",
+    "sign": "#F4F4F2",
+    "counter": "#C98A55",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "glass",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "shelves",
+     "n": 3,
+     "color": "#C98A55"
+    }
+   ]
+  },
+  {
+   "id": "shop_19_coffee_shop",
+   "kind": "shop",
+   "category": "coffee",
+   "weight": 2,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#6B4A3A",
+    "trim": "#2B2B2B",
+    "roof": "#2B2B2B",
+    "awning": "#2B2B2B",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#8A5A3C",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "shed",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "counter",
+     "n": 1,
+     "color": "#8A5A3C"
+    }
+   ]
+  },
+  {
+   "id": "shop_20_bakery",
+   "kind": "shop",
+   "category": "bakery",
+   "weight": 2,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#F2B6C6",
+    "trim": "#FFFFFF",
+    "roof": "#F8D9E1",
+    "awning": "#E86A92",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#F7E1C8",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "counter",
+     "n": 1,
+     "color": "#F7E1C8"
+    }
+   ]
+  },
+  {
+   "id": "shop_21_fast_food_stall",
+   "kind": "shop",
+   "category": "fastfood",
+   "weight": 2,
+   "footprint": [
+    8,
+    6
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#D8453F",
+    "trim": "#FFFFFF",
+    "roof": "#F0B5B1",
+    "awning": "#D9473F",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#F4F4F2",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "signboard",
+     "n": 1,
+     "color": "#FFFFFF"
+    },
+    {
+     "t": "counter",
+     "n": 1,
+     "color": "#F4F4F2"
+    }
+   ]
+  },
+  {
+   "id": "shop_22_ice_cream_cart",
+   "kind": "cart",
+   "category": "icecream",
+   "weight": 1.5,
+   "footprint": [
+    4,
+    3
+   ],
+   "wallHeight": 1.2,
+   "colors": {
+    "wall": "#F4F4F2",
+    "trim": "#B8BDC2",
+    "roof": "#FFFFFF",
+    "post": "#8A8F96",
+    "awning": "#F2D04A",
+    "awning2": "#E86A92",
+    "counter": "#F4F4F2",
+    "sign": "#F4F4F2"
+   },
+   "umbrellas": {
+    "n": 1,
+    "colors": [
+     "#4FB3E0",
+     "#F2D04A",
+     "#E86A92",
+     "#6CC27E"
+    ],
+    "radius": 2.0,
+    "height": 3.0,
+    "segments": 6
+   },
+   "wheels": 2,
+   "props": []
+  },
+  {
+   "id": "shop_23_cold_drink_shop",
+   "kind": "shop",
+   "category": "drinks",
+   "weight": 2,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#5E96D4",
+    "trim": "#FFFFFF",
+    "roof": "#BCD6EE",
+    "awning": "#3E7FC4",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#FFFFFF",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "glass",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "fridges",
+     "n": 2,
+     "color": "#CFE8F2"
+    }
+   ]
+  },
+  {
+   "id": "shop_24_lottery_shop",
+   "kind": "shop",
+   "category": "lottery",
+   "weight": 1.5,
+   "footprint": [
+    7,
+    6
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#F0A24A",
+    "trim": "#FFFFFF",
+    "roof": "#F8D3A4",
+    "awning": "#EE8A3C",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#E8A64C",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "counter",
+     "n": 1,
+     "color": "#E8A64C"
+    }
+   ]
+  },
+  {
+   "id": "shop_25_gold_shop",
+   "kind": "shop",
+   "category": "gold",
+   "weight": 1,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.8,
+   "colors": {
+    "wall": "#EFEAD8",
+    "trim": "#D9B24C",
+    "roof": "#E4DCC2",
+    "awning": "#D9B24C",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#D9B24C",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "glass",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "archDoor",
+     "n": 1,
+     "color": "#8A5A32"
+    }
+   ],
+   "door": {
+    "arched": true
+   }
+  },
+  {
+   "id": "shop_26_flower_shop",
+   "kind": "shop",
+   "category": "flowers",
+   "weight": 1.5,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#6DC27E",
+    "trim": "#FFFFFF",
+    "roof": "#CDEBD3",
+    "awning": "#4FA25A",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#FFFFFF",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "flowerBuckets",
+     "n": 5,
+     "color": [
+      "#E86AA6",
+      "#9B59D0",
+      "#F2D04A",
+      "#FF8A65"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shop_27_souvenir_shop",
+   "kind": "shop",
+   "category": "souvenir",
+   "weight": 1.5,
+   "footprint": [
+    9,
+    7
+   ],
+   "wallHeight": 3.6,
+   "colors": {
+    "wall": "#D9C29A",
+    "trim": "#8A5A32",
+    "roof": "#E8D9B5",
+    "awning": "#C9A878",
+    "awning2": "#FFFFFF",
+    "sign": "#F4F4F2",
+    "counter": "#C98A55",
+    "post": "#8A8F96"
+   },
+   "roof": {
+    "type": "shed",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "front": {
+    "type": "open",
+    "inset": 0.9
+   },
+   "awning": {
+    "depth": 2.0,
+    "stripes": 8,
+    "tilt": 0.35
+   },
+   "sign": {
+    "w": 0.62,
+    "h": 0.9
+   },
+   "props": [
+    {
+     "t": "pots",
+     "n": 4,
+     "color": "#B8602C"
+    },
+    {
+     "t": "crates",
+     "n": 2,
+     "fill": "mixed"
+    }
+   ]
+  },
+  {
+   "id": "shop_28_gas_station",
+   "kind": "station",
+   "category": "gas",
+   "weight": 0.4,
+   "footprint": [
+    14,
+    12
+   ],
+   "wallHeight": 4.6,
+   "colors": {
+    "wall": "#F4F4F2",
+    "trim": "#FFFFFF",
+    "roof": "#D9473F",
+    "post": "#F4F4F2",
+    "awning": "#D9473F",
+    "awning2": "#FFFFFF",
+    "counter": "#D9473F",
+    "sign": "#F4F4F2"
+   },
+   "roof": {
+    "type": "canopy",
+    "overhang": 0.3,
+    "thickness": 0.5
+   },
+   "posts": {
+    "count": 4,
+    "size": 0.5
+   },
+   "pumps": {
+    "n": 2,
+    "color": "#D9473F"
+   },
+   "kiosk": {
+    "side": "back",
+    "w": 4,
+    "d": 3,
+    "color": "#F4F4F2"
+   },
+   "props": []
+  },
+  {
+   "id": "shop_29_bank",
+   "kind": "civic",
+   "category": "bank",
+   "weight": 0.4,
+   "footprint": [
+    12,
+    9
+   ],
+   "wallHeight": 4.4,
+   "colors": {
+    "wall": "#E6E4DD",
+    "trim": "#FFFFFF",
+    "roof": "#D2D0C8",
+    "post": "#F4F4F2",
+    "awning": "#D2D0C8",
+    "awning2": "#FFFFFF",
+    "counter": "#D2D0C8",
+    "sign": "#F4F4F2"
+   },
+   "roof": {
+    "type": "pediment",
+    "overhang": 0.6,
+    "pitch": 0.25
+   },
+   "columns": {
+    "count": 6,
+    "height": 3.6
+   },
+   "steps": 3,
+   "props": []
+  },
+  {
+   "id": "shop_30_police_station",
+   "kind": "civic",
+   "category": "police",
+   "weight": 0.4,
+   "footprint": [
+    12,
+    9
+   ],
+   "wallHeight": 3.8,
+   "colors": {
+    "wall": "#A9AFBA",
+    "trim": "#FFFFFF",
+    "roof": "#8A909B",
+    "post": "#6E7480",
+    "awning": "#8A909B",
+    "awning2": "#FFFFFF",
+    "counter": "#8A909B",
+    "sign": "#F4F4F2"
+   },
+   "roof": {
+    "type": "flat",
+    "overhang": 0.5,
+    "parapet": true
+   },
+   "windows": {
+    "perSide": 2,
+    "style": "dark"
+   },
+   "flagpole": {
+    "height": 6,
+    "flag": "#D9473F"
+   },
+   "props": []
+  }
+ ]
+}
